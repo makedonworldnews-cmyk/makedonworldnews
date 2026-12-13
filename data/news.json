@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:37:53Z",
+  "updatedAt": "2026-12-13T13:53:24Z",
   "groups": [
     {
       "region": "Македонија",
@@ -12,39 +12,63 @@
         },
         {
           "source": "Makfax",
-          "title": "⚠️ Не може да се вчита (извор/timeout)",
-          "link": "https://makfax.com.mk/feed/",
-          "published": ""
+          "title": "Црвениот крст отвори телефонски линии за донации за настраданите во Србија",
+          "link": "https://makfax.com.mk/makedonija/crveniot-krst-otvori-telefonski-linii-za-donacii-za-nastradanite-vo-srbija/",
+          "published": "Sun, 13 Dec 2026 13:31:48 +0000"
+        },
+        {
+          "source": "Makfax",
+          "title": "Битолчанец починал на скопските клиники, бил повреден додека работел во рудникот „Суводол“",
+          "link": "https://makfax.com.mk/crna-hronika/bitolchanec-pochinal-na-skopskite-kliniki-bil-povreden-dodeka-rabotel-vo-rudnikot-suvodol/",
+          "published": "Sun, 13 Dec 2026 13:17:32 +0000"
+        },
+        {
+          "source": "Makfax",
+          "title": "Приведен 32 годишник во Ѓорче Петров, пијан се однесувал агресивно кон случајни минувачи",
+          "link": "https://makfax.com.mk/crna-hronika/priveden-32-godishnik-vo-gorche-petrov-pijan-se-odnesuval-agresivno-kon-sluchajni-minuvachi/",
+          "published": "Sun, 13 Dec 2026 13:15:38 +0000"
+        },
+        {
+          "source": "Makfax",
+          "title": "Стефковски: Очи в очи разговаравме со граѓаните на Чаир",
+          "link": "https://makfax.com.mk/makedonija/politika/stefkovski-ochi-v-ochi-razgovaravme-so-graganite-na-chair/",
+          "published": "Sun, 13 Dec 2026 13:11:35 +0000"
+        },
+        {
+          "source": "Makfax",
+          "title": "Даниловски: Помала градинка за повеќе пари во Аеродром, тендер од 3,3 милиони евра за омилената фирма на ВМРО-ДПМНЕ во Аеродром – Пирамид Билдинг",
+          "link": "https://makfax.com.mk/makedonija/politika/danilovski-pomala-gradinka-za-poveke-pari-vo-aerodrom-tender-od-33-milioni-evra-za-omilenata-firma-na-vmro-dpmne-vo-aerodrom-piramid-bilding/",
+          "published": "Sun, 13 Dec 2026 13:10:57 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Ла Лига: „Шестка“ на Барса во Малага за 11 бода пред Реал, Алавес анулираше 0:3 кај Леванте",
-          "link": "https://netpress.com.mk/la-liga-shestka-na-barsa-vo-malaga-za-11-boda-pred-real-alaves-anulirashe-03-kaj-levante/",
-          "published": "Sat, 12 Dec 2026 23:01:11 +0000"
+          "title": "Средовечен скопјанец нападнал келнерка-тинејџерка, па потоа ја посипал со течност",
+          "link": "https://netpress.com.mk/sredovechen-skopjanecz-napadnal-kelnerka-tinejdherka-pa-potoa-ja-posipal-so-technost/",
+          "published": "Sun, 13 Dec 2026 13:42:37 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Лига 1: Париското дерби за двократниот европски шампион, Ланс победи кај Ница",
-          "link": "https://netpress.com.mk/liga-1-pariskoto-derbi-za-dvokratniot-evropski-shampion-lans-pobedi-kaj-nicza/",
-          "published": "Sat, 12 Dec 2026 22:36:06 +0000"
+          "title": "Астрономите открија две блиски супермасивни црни дупки",
+          "link": "https://netpress.com.mk/astronomite-otkrija-dve-bliski-supermasivni-czrni-dupki/",
+          "published": "Sun, 13 Dec 2026 13:40:07 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Серија А: Комо преку Болоња на петтата позиција, важна победа на Сасуоло",
-          "link": "https://netpress.com.mk/serija-a-komo-preku-bolona-na-pettata-poziczija-vazhna-pobeda-na-sasuolo/",
-          "published": "Sat, 12 Dec 2026 22:19:26 +0000"
+          "title": "Затвореник-скопјанец починал во Клинички центар",
+          "link": "https://netpress.com.mk/zatvorenik-skopjanecz-pochinal-vo-klinichki-czentar/",
+          "published": "Sun, 13 Dec 2026 13:30:10 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Трамп го потпишат законот за спречување на затворањето на владата",
-          "link": "https://netpress.com.mk/tramp-go-potpishat-zakonot-za-sprechuvane-na-zatvoraneto-na-vladata/",
-          "published": "Sat, 12 Dec 2026 21:51:50 +0000"
+          "title": "Провалници од аптека во Чаир ја однеле касата",
+          "link": "https://netpress.com.mk/provalniczi-od-apteka-vo-chair-ja-odnele-kasata/",
+          "published": "Sun, 13 Dec 2026 13:11:46 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Премиер лига: Без победник во дербито меѓу Манчестер Сити и Челзи",
-          "link": "https://netpress.com.mk/premier-liga-bez-pobednik-vo-derbito-megu-manchester-siti-i-chelzi/",
-          "published": "Sat, 12 Dec 2026 21:22:57 +0000"
+          "title": "Цела седмица претежно сончево време со променлива облачност",
+          "link": "https://netpress.com.mk/czela-sedmicza-pretezhno-sonchevo-vreme-so-promenliva-oblachnost/",
+          "published": "Sun, 13 Dec 2026 13:09:04 +0000"
         }
       ]
     },
@@ -53,21 +77,15 @@
       "items": [
         {
           "source": "BBC",
-          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-          "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 12 Dec 2026 21:08:28 GMT"
+          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 13 Dec 2026 10:38:08 GMT"
         },
         {
           "source": "BBC",
-          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-          "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 12 Dec 2026 11:33:13 GMT"
-        },
-        {
-          "source": "BBC",
-          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-          "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 12 Dec 2026 19:36:43 GMT"
+          "title": "What we know about the deadly Serbia factory blast",
+          "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 13 Dec 2026 06:34:05 GMT"
         },
         {
           "source": "BBC",
@@ -77,39 +95,45 @@
         },
         {
           "source": "BBC",
-          "title": "500 applications and no luck: A top student's battle to find a job in China",
-          "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 12 Dec 2026 22:59:55 GMT"
+          "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+          "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 13 Dec 2026 03:36:30 GMT"
+        },
+        {
+          "source": "BBC",
+          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+          "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 13 Dec 2026 11:33:40 GMT"
         },
         {
           "source": "Al Jazeera",
-          "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
-          "published": "Sun, 13 Dec 2026 00:00:00 +0000"
+          "title": "Residents remain in shock after Serbia’s Baric explosion",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss",
+          "published": "Sun, 13 Dec 2026 13:52:09 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
-          "published": "Sat, 12 Dec 2026 23:54:21 +0000"
+          "title": "Malcolm X: Justice by any means",
+          "link": "https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means?traffic_source=rss",
+          "published": "Sun, 13 Dec 2026 13:33:45 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Trump condemns Milwaukee mosque shooting",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
-          "published": "Sat, 12 Dec 2026 23:35:36 +0000"
+          "title": "Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final",
+          "link": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss",
+          "published": "Sun, 13 Dec 2026 13:10:21 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
-          "published": "Sat, 12 Dec 2026 23:06:57 +0000"
+          "title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
+          "link": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
+          "published": "Sun, 13 Dec 2026 13:04:15 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Tens of thousands rally against far-right AfD across Germany",
-          "link": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss",
-          "published": "Sat, 12 Dec 2026 22:55:58 +0000"
+          "title": "How war is reshaping business, trade and the economy in Sudan",
+          "link": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
+          "published": "Sun, 13 Dec 2026 12:37:55 +0000"
         }
       ]
     }
