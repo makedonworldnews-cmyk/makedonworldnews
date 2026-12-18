@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:18:55Z",
+  "updatedAt": "2026-12-18T14:05:15Z",
   "groups": [
     {
       "region": "Македонија",
@@ -12,39 +12,63 @@
         },
         {
           "source": "Makfax",
-          "title": "⚠️ Не може да се вчита (извор/timeout)",
-          "link": "https://makfax.com.mk/feed/",
-          "published": ""
+          "title": "Нема повеќе светлечки реклами за коцкање: нови правила за казината и обложувалниците",
+          "link": "https://makfax.com.mk/makedonija/nema-poveke-svetlechki-reklami-za-kockanje-novi-pravila-za-kazinata-i-oblozhuvalnicite/",
+          "published": "Fri, 18 Dec 2026 13:49:48 +0000"
+        },
+        {
+          "source": "Makfax",
+          "title": "Променливо облачно време за викендот, најмногу дожд од понеделник",
+          "link": "https://makfax.com.mk/makedonija/promenlivo-oblachno-vreme-za-vikendot-najmnogu-dozhd-od-ponedelnik/",
+          "published": "Fri, 18 Dec 2026 13:43:13 +0000"
+        },
+        {
+          "source": "Makfax",
+          "title": "ДОМ по најавите за дата-центри: Македонија не смее да стане терен за инвестиции што ги трошат ресурсите, а профитот го изнесуваат надвор",
+          "link": "https://makfax.com.mk/makedonija/dom-po-najavite-za-data-centri-makedonija-ne-smee-da-stane-teren-za-investicii-shto-gi-troshat-resursite-a-profitot-go-iznesuvaat-nadvor/",
+          "published": "Fri, 18 Dec 2026 13:22:09 +0000"
+        },
+        {
+          "source": "Makfax",
+          "title": "Осум децении Филолошки факултет „Блаже Конески“; Јаневска: Продолжуваме со поддршката на високото образование и научните истражувања",
+          "link": "https://makfax.com.mk/makedonija/osum-decenii-filoloshki-fakultet-blazhe-koneski-janevska-prodolzhuvame-so-poddrshkata-na-visokoto-obrazovanie-i-nauchnite-istrazhuvanja/",
+          "published": "Fri, 18 Dec 2026 13:13:18 +0000"
+        },
+        {
+          "source": "Makfax",
+          "title": "Педијатар во Германија злоупотребувал повеќе од 70 деца, осуден на 12 години затвор",
+          "link": "https://makfax.com.mk/svet/pedijatar-vo-germanija-zloupotrebuval-poveke-od-70-deca-osuden-na-12-godini-zatvor/",
+          "published": "Fri, 18 Dec 2026 13:06:32 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Продолжува падот на „Stellantis“ поради сомнежите на инвеститорите во врска со планот за закрепнување",
-          "link": "https://netpress.com.mk/prodolzhuva-padot-na-stellantis-poradi-somnezhite-na-investitorite-vo-vrska-so-planot-za-zakrepnuvane/",
-          "published": "Fri, 18 Dec 2026 07:17:57 +0000"
+          "title": "Стануваме енергетска раскрсница, поврзани со сите наши соседи",
+          "link": "https://netpress.com.mk/stanuvame-energetska-raskrsnicza-povrzani-so-site-nashi-sosedi/",
+          "published": "Fri, 18 Dec 2026 14:03:11 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Дарио Ивановски и Мелиса Димитриоски најдобри во македонската атлетика за 2026 година",
-          "link": "https://netpress.com.mk/dario-ivanovski-i-melisa-dimitrioski-najdobri-vo-makedonskata-atletika-za-2026-godina/",
-          "published": "Fri, 18 Dec 2026 07:14:11 +0000"
+          "title": "ЕУ одобри 20 милиони евра за македонската армија",
+          "link": "https://netpress.com.mk/eu-odobri-20-milioni-evra-za-makedonskata-armija/",
+          "published": "Fri, 18 Dec 2026 14:03:01 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Зеленски разговарал со новиот израелски премиер Ајзенкот",
-          "link": "https://netpress.com.mk/zelenski-razgovaral-so-noviot-izraelski-premier-ajzenkot/",
-          "published": "Fri, 18 Dec 2026 06:57:24 +0000"
+          "title": "Waymo: Нашите роботакси се многу побезбедни од возачите во Лос Анџелес",
+          "link": "https://netpress.com.mk/waymo-nashite-robotaksi-se-mnogu-pobezbedni-od-vozachite-vo-los-andheles/",
+          "published": "Fri, 18 Dec 2026 14:00:42 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Силен раст на европските берзи поттикнати од производителите на чипови и по одлуката на ЕСВ",
-          "link": "https://netpress.com.mk/silen-rast-na-evropskite-berzi-pottiknati-od-proizvoditelite-na-chipovi-i-po-odlukata-na-esv/",
-          "published": "Fri, 18 Dec 2026 06:37:21 +0000"
+          "title": "Детето пронајдено мртво во Хром, се обесило",
+          "link": "https://netpress.com.mk/deteto-pronajdeno-mrtvo-vo-hrom-se-obesilo/",
+          "published": "Fri, 18 Dec 2026 13:51:02 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Дневен хороскоп за петок, 18-ти декември 2026-та",
-          "link": "https://netpress.com.mk/dneven-horoskop-za-petok-18-ti-dekemvri-2026-ta/",
-          "published": "Fri, 18 Dec 2026 06:17:39 +0000"
+          "title": "Молдавската претседателка си ја зголемила платата за 150%",
+          "link": "https://netpress.com.mk/moldavskata-pretsedatelka-si-ja-zgolemila-platata-za-150/",
+          "published": "Fri, 18 Dec 2026 13:31:07 +0000"
         }
       ]
     },
@@ -55,61 +79,61 @@
           "source": "BBC",
           "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
           "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 05:44:39 GMT"
+          "published": "Fri, 18 Dec 2026 10:44:25 GMT"
+        },
+        {
+          "source": "BBC",
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 13:12:29 GMT"
+        },
+        {
+          "source": "BBC",
+          "title": "German states back commission to assess possible AfD ban",
+          "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 14:01:45 GMT"
         },
         {
           "source": "BBC",
           "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
           "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 05:18:13 GMT"
+          "published": "Fri, 18 Dec 2026 08:22:27 GMT"
         },
         {
           "source": "BBC",
-          "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
-          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 00:32:48 GMT"
-        },
-        {
-          "source": "BBC",
-          "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-          "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 07:06:04 GMT"
-        },
-        {
-          "source": "BBC",
-          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-          "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 02:02:10 GMT"
+          "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+          "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 13:07:59 GMT"
         },
         {
           "source": "Al Jazeera",
-          "title": "Death toll from India coal mine explosion rises to 42",
-          "link": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
-          "published": "Fri, 18 Dec 2026 06:40:21 +0000"
+          "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+          "published": "Fri, 18 Dec 2026 13:54:52 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Former Kosovo PM released after supporters violently confront police",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/former-kosovo-pm-released-after-supporters-violently-confront-police?traffic_source=rss",
-          "published": "Fri, 18 Dec 2026 06:38:02 +0000"
+          "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+          "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+          "published": "Fri, 18 Dec 2026 13:45:57 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Everton crush Fleetwood Town’s League Cup dream to reach semifinals",
-          "link": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss",
-          "published": "Fri, 18 Dec 2026 06:21:35 +0000"
+          "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+          "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+          "published": "Fri, 18 Dec 2026 13:38:16 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
-          "link": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
-          "published": "Fri, 18 Dec 2026 06:07:13 +0000"
+          "title": "Israeli forces fire stun grenades at Al Jazeera crew",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
+          "published": "Fri, 18 Dec 2026 13:27:16 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "JD Vance is wrong about the NHS",
-          "link": "https://www.aljazeera.com/opinions/2026/12/18/jd-vance-is-wrong-about-the-nhs?traffic_source=rss",
-          "published": "Fri, 18 Dec 2026 06:05:51 +0000"
+          "title": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
+          "link": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
+          "published": "Fri, 18 Dec 2026 12:31:23 +0000"
         }
       ]
     }
