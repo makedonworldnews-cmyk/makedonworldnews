@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:33:08Z",
+  "updatedAt": "2026-12-18T01:44:11Z",
   "groups": [
     {
       "region": "Македонија",
@@ -18,6 +18,24 @@
         },
         {
           "source": "NetPress",
+          "title": "Резултати Евролига",
+          "link": "https://netpress.com.mk/rezultati-evroliga/",
+          "published": "Thu, 17 Dec 2026 23:09:58 +0000"
+        },
+        {
+          "source": "NetPress",
+          "title": "Реал Мадрид во осминафиналето на Копа дел реј",
+          "link": "https://netpress.com.mk/real-madrid-vo-osminafinaleto-na-kopa-del-rej/",
+          "published": "Thu, 17 Dec 2026 23:02:25 +0000"
+        },
+        {
+          "source": "NetPress",
+          "title": "Преглед Конференциска лига: Монако, Фрајбург и Аталанта со убедливи победи на првите три места",
+          "link": "https://netpress.com.mk/pregled-konferencziska-liga-monako-frajburg-i-atalanta-so-ubedlivi-pobedi-na-prvite-tri-mesta/",
+          "published": "Thu, 17 Dec 2026 22:42:38 +0000"
+        },
+        {
+          "source": "NetPress",
           "title": "Евертон во полуфиналето на Лига купот",
           "link": "https://netpress.com.mk/everton-vo-polufinaleto-na-liga-kupot/",
           "published": "Thu, 17 Dec 2026 22:20:30 +0000"
@@ -27,24 +45,6 @@
           "title": "Единаесет повредени во несреќа со кочија во Австрија",
           "link": "https://netpress.com.mk/edinaeset-povredeni-vo-nesreka-so-kochija-vo-avstrija/",
           "published": "Thu, 17 Dec 2026 21:56:32 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Претставничкиот дом го поништи ветото на Трамп на нацрт-законот за досиејата на Епштајн",
-          "link": "https://netpress.com.mk/pretstavnichkiot-dom-go-ponishti-vetoto-na-tramp-na-naczrt-zakonot-za-dosiejata-na-epshtajn/",
-          "published": "Thu, 17 Dec 2026 21:53:18 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "ВИДЕО| НБА ги казни Јокиќ и Морант",
-          "link": "https://netpress.com.mk/video-nba-gi-kazni-jokik-i-morant/",
-          "published": "Thu, 17 Dec 2026 21:39:34 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Сојузниците во НАТО близу целта од 70 милијарди евра за воена помош за Украина, тврди Руте",
-          "link": "https://netpress.com.mk/sojuzniczite-vo-nato-blizu-czelta-od-70-milijardi-evra-za-voena-pomosh-za-ukraina-tvrdi-rute/",
-          "published": "Thu, 17 Dec 2026 21:27:39 +0000"
         }
       ]
     },
@@ -55,13 +55,19 @@
           "source": "BBC",
           "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
           "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 22:21:37 GMT"
+          "published": "Thu, 17 Dec 2026 23:57:19 GMT"
         },
         {
           "source": "BBC",
           "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
           "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
           "published": "Thu, 17 Dec 2026 11:20:14 GMT"
+        },
+        {
+          "source": "BBC",
+          "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 00:32:48 GMT"
         },
         {
           "source": "BBC",
@@ -76,40 +82,34 @@
           "published": "Thu, 17 Dec 2026 16:38:34 GMT"
         },
         {
-          "source": "BBC",
-          "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-          "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 21:20:29 GMT"
+          "source": "Al Jazeera",
+          "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+          "link": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+          "published": "Fri, 18 Dec 2026 01:20:38 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Trump blasts Congress for overriding his Epstein files bill",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
-          "published": "Thu, 17 Dec 2026 22:16:29 +0000"
+          "title": "Republicans defy Trump and override veto to release Epstein files",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+          "published": "Fri, 18 Dec 2026 01:01:40 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
-          "link": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
-          "published": "Thu, 17 Dec 2026 21:46:18 +0000"
+          "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+          "link": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+          "published": "Fri, 18 Dec 2026 00:21:30 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
-          "link": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
-          "published": "Thu, 17 Dec 2026 21:18:33 +0000"
+          "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+          "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+          "published": "Fri, 18 Dec 2026 00:07:56 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
-          "link": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
-          "published": "Thu, 17 Dec 2026 20:44:18 +0000"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-          "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-          "published": "Thu, 17 Dec 2026 20:39:15 +0000"
+          "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+          "published": "Fri, 18 Dec 2026 00:00:00 +0000"
         }
       ]
     }
