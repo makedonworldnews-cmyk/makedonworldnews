@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:57:11Z",
+  "updatedAt": "2026-12-19T13:00:35Z",
   "groups": [
     {
       "region": "Македонија",
@@ -12,39 +12,63 @@
         },
         {
           "source": "Makfax",
-          "title": "Невидена драма во Катовице, Франција по продолженија ја детронизира Норвешка",
-          "link": "https://makfax.com.mk/sport/nevidena-drama-vo-katovice-francija-po-prodolzhenija-ja-detronizira-norveshka/",
-          "published": "Fri, 18 Dec 2026 22:29:22 +0000"
+          "title": "Пријавено сексуално насилство врз малолетничка во Ресен, осомничено лице од Прилеп",
+          "link": "https://makfax.com.mk/crna-hronika/prijaveno-seksualno-nasilstvo-vrz-maloletnichka-vo-resen-osomnicheno-lice-od-prilep/",
+          "published": "Sat, 19 Dec 2026 12:39:24 +0000"
         },
         {
           "source": "Makfax",
-          "title": "(Видео) Баерн со победа ја заврши годината",
-          "link": "https://makfax.com.mk/sport/video-baern-so-pobeda-ja-zavrshi-godinata/",
-          "published": "Fri, 18 Dec 2026 22:14:03 +0000"
+          "title": "Ахмети изрази сочувство за загинатите млади во тешката сообраќајка во Тетово",
+          "link": "https://makfax.com.mk/makedonija/ahmeti-izrazi-sochuvstvo-za-zaginatite-mladi-vo-teshkata-soobrakajka-vo-tetovo/",
+          "published": "Sat, 19 Dec 2026 12:30:46 +0000"
         },
         {
           "source": "Makfax",
-          "title": "(Видео) Интер со „петарда’ одговори на победата на Лацио",
-          "link": "https://makfax.com.mk/sport/video-inter-so-petarda-odgovori-na-pobedata-na-lacio/",
-          "published": "Fri, 18 Dec 2026 22:07:53 +0000"
+          "title": "Холанѓанец пријавен за шверц на дрога, на Табановце му пронашле хашиш и халуциногени печурки",
+          "link": "https://makfax.com.mk/crna-hronika/holanganec-prijaven-za-shverc-na-droga-na-tabanovce-mu-pronashle-hashish-i-halucinogeni-pechurki/",
+          "published": "Sat, 19 Dec 2026 12:17:16 +0000"
         },
         {
           "source": "Makfax",
-          "title": "Украински командант: Ние повеќе не сме животни во ќош",
-          "link": "https://makfax.com.mk/svet/ukrainski-komandant-veke-ne-sme-zhivotni-vo-kosh/",
-          "published": "Fri, 18 Dec 2026 20:51:43 +0000"
+          "title": "Левица бара оставка од Велковски: Фирмите на лицата со попреченост цела година чекаат поврат на придонесите",
+          "link": "https://makfax.com.mk/makedonija/levica-bara-ostavka-od-velkovski-firmite-na-licata-so-poprechenost-cela-godina-chekaat-povrat-na-pridonesite/",
+          "published": "Sat, 19 Dec 2026 12:15:19 +0000"
         },
         {
           "source": "Makfax",
-          "title": "Грците возат најстари автомобили во Европската Унија, според последните анализи",
-          "link": "https://makfax.com.mk/svet/region/grcite-vozat-najstari-avtomobili-vo-evropskata-unija-spored-poslednite-analizi/",
-          "published": "Fri, 18 Dec 2026 20:45:59 +0000"
+          "title": "Филипче бара ДДВ-то за струјата да се намали од 18 на 5 отсто за да нема поскапување за граѓаните",
+          "link": "https://makfax.com.mk/makedonija/filipche-bara-ddv-to-za-strujata-da-se-namali-od-18-na-5-otsto-za-da-nema-poskapuvanje-za-graganite/",
+          "published": "Sat, 19 Dec 2026 12:10:48 +0000"
         },
         {
           "source": "NetPress",
-          "title": "⚠️ Не може да се вчита (извор/timeout)",
-          "link": "https://netpress.com.mk/feed/",
-          "published": ""
+          "title": "Мерц на 10-годишнината од нападот: Правиме сè за да ги заштитиме божикните базари",
+          "link": "https://netpress.com.mk/mercz-na-10-godishninata-od-napadot-pravime-se-za-da-gi-zashtitime-bozhiknite-bazari/",
+          "published": "Sat, 19 Dec 2026 12:54:54 +0000"
+        },
+        {
+          "source": "NetPress",
+          "title": "За новиот систем за наплата на патарина добивме признание од Европската транспортна заедница",
+          "link": "https://netpress.com.mk/za-noviot-sistem-za-naplata-na-patarina-dobivme-priznanie-od-evropskata-transportna-zaednicza/",
+          "published": "Sat, 19 Dec 2026 12:46:18 +0000"
+        },
+        {
+          "source": "NetPress",
+          "title": "Новиот предложен кривичен законик доби позитивна оценка од Брисел",
+          "link": "https://netpress.com.mk/noviot-predlozhen-krivichen-zakonik-dobi-pozitivna-oczenka-od-brisel/",
+          "published": "Sat, 19 Dec 2026 12:20:32 +0000"
+        },
+        {
+          "source": "NetPress",
+          "title": "Видео од сообраќајката во која загинаа две млади момчиња",
+          "link": "https://netpress.com.mk/video-od-soobrakajkata-vo-koja-zaginaa-dve-mladi-momchina/",
+          "published": "Sat, 19 Dec 2026 12:02:12 +0000"
+        },
+        {
+          "source": "NetPress",
+          "title": "Четири лица повредени во напад со нож во Пеќ",
+          "link": "https://netpress.com.mk/chetiri-licza-povredeni-vo-napad-so-nozh-vo-pek/",
+          "published": "Sat, 19 Dec 2026 11:48:47 +0000"
         }
       ]
     },
@@ -59,9 +83,15 @@
         },
         {
           "source": "BBC",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-          "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 00:12:39 GMT"
+          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 12:37:58 GMT"
+        },
+        {
+          "source": "BBC",
+          "title": "US says thousands of Somali refugees could be deported",
+          "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 07:27:23 GMT"
         },
         {
           "source": "BBC",
@@ -71,45 +101,39 @@
         },
         {
           "source": "BBC",
-          "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-          "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 03:33:24 GMT"
-        },
-        {
-          "source": "BBC",
-          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-          "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 19:55:02 GMT"
+          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+          "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 00:33:50 GMT"
         },
         {
           "source": "Al Jazeera",
-          "title": "Hull City under investigation by regulator over stadium security disclosure",
-          "link": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
-          "published": "Sat, 19 Dec 2026 06:32:13 +0000"
+          "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+          "link": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+          "published": "Sat, 19 Dec 2026 12:35:33 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
-          "link": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
-          "published": "Sat, 19 Dec 2026 06:19:27 +0000"
+          "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+          "link": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+          "published": "Sat, 19 Dec 2026 12:27:30 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
-          "link": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
-          "published": "Sat, 19 Dec 2026 05:45:38 +0000"
+          "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+          "published": "Sat, 19 Dec 2026 12:10:09 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
-          "link": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
-          "published": "Sat, 19 Dec 2026 05:22:54 +0000"
+          "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
+          "link": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
+          "published": "Sat, 19 Dec 2026 11:55:53 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Hegseth casts himself apart from ‘boring’ conservatives",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
-          "published": "Sat, 19 Dec 2026 05:20:28 +0000"
+          "title": "Why is the world fighting over AI chips?",
+          "link": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
+          "published": "Sat, 19 Dec 2026 11:30:48 +0000"
         }
       ]
     }
