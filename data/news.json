@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:36:09Z",
+  "updatedAt": "2026-12-19T06:57:11Z",
   "groups": [
     {
       "region": "Македонија",
@@ -42,33 +42,9 @@
         },
         {
           "source": "NetPress",
-          "title": "Евролига – резултати",
-          "link": "https://netpress.com.mk/evroliga-rezultati-5/",
-          "published": "Fri, 18 Dec 2026 22:57:18 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Серија A: Високи гостински победи на Интер и Лацио",
-          "link": "https://netpress.com.mk/serija-a-visoki-gostinski-pobedi-na-inter-i-laczio/",
-          "published": "Fri, 18 Dec 2026 22:36:30 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Бундеслига: Рутинска победа на Баерн против Вердер",
-          "link": "https://netpress.com.mk/bundesliga-rutinska-pobeda-na-baern-protiv-verder/",
-          "published": "Fri, 18 Dec 2026 21:54:09 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Советот за безбедност на ОН го поддржа постепеното повлекување на УНИФИЛ од Либан",
-          "link": "https://netpress.com.mk/sovetot-za-bezbednost-na-on-go-poddrzha-postepenoto-povlekuvane-na-unifil-od-liban/",
-          "published": "Fri, 18 Dec 2026 21:44:09 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Германија: Горниот дом на парламентот започна процес за забрана на AfD",
-          "link": "https://netpress.com.mk/germanija-gorniot-dom-na-parlamentot-zapochna-proczes-za-zabrana-na-afd/",
-          "published": "Fri, 18 Dec 2026 21:15:05 +0000"
+          "title": "⚠️ Не може да се вчита (извор/timeout)",
+          "link": "https://netpress.com.mk/feed/",
+          "published": ""
         }
       ]
     },
@@ -91,7 +67,13 @@
           "source": "BBC",
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 21:45:15 GMT"
+          "published": "Sat, 19 Dec 2026 05:13:33 GMT"
+        },
+        {
+          "source": "BBC",
+          "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+          "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 03:33:24 GMT"
         },
         {
           "source": "BBC",
@@ -100,40 +82,34 @@
           "published": "Fri, 18 Dec 2026 19:55:02 GMT"
         },
         {
-          "source": "BBC",
-          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-          "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 00:33:50 GMT"
+          "source": "Al Jazeera",
+          "title": "Hull City under investigation by regulator over stadium security disclosure",
+          "link": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
+          "published": "Sat, 19 Dec 2026 06:32:13 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Death toll from mudslide in Peruvian Andes rises to 21",
-          "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-          "published": "Sat, 19 Dec 2026 01:08:07 +0000"
+          "title": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
+          "link": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
+          "published": "Sat, 19 Dec 2026 06:19:27 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-          "published": "Sat, 19 Dec 2026 00:52:41 +0000"
+          "title": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
+          "link": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
+          "published": "Sat, 19 Dec 2026 05:45:38 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-          "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-          "published": "Sat, 19 Dec 2026 00:43:17 +0000"
+          "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+          "link": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+          "published": "Sat, 19 Dec 2026 05:22:54 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-          "published": "Sat, 19 Dec 2026 00:22:17 +0000"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-          "published": "Sat, 19 Dec 2026 00:00:00 +0000"
+          "title": "Hegseth casts himself apart from ‘boring’ conservatives",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
+          "published": "Sat, 19 Dec 2026 05:20:28 +0000"
         }
       ]
     }
