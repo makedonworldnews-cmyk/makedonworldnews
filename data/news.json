@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:43:52Z",
+  "updatedAt": "2026-12-20T21:57:46Z",
   "groups": [
     {
       "region": "Македонија",
@@ -9,6 +9,24 @@
           "title": "⚠️ Не може да се вчита (извор/timeout)",
           "link": "https://mia.mk/rss",
           "published": ""
+        },
+        {
+          "source": "Makfax",
+          "title": "Речиси 180 енергетски објекти погодени во Украина за една недела",
+          "link": "https://makfax.com.mk/svet/rechisi-180-energetski-objekti-pogodeni-vo-ukraina-za-edna-nedela/",
+          "published": "Sun, 20 Dec 2026 19:36:13 +0000"
+        },
+        {
+          "source": "Makfax",
+          "title": "Француските ракометарки ја декасираа Германија и ја освоија европската титула",
+          "link": "https://makfax.com.mk/sport/francuskite-rakometarki-ja-dekasiraa-germanija-i-ja-osvoija-evropskata-titula/",
+          "published": "Sun, 20 Dec 2026 19:09:03 +0000"
+        },
+        {
+          "source": "Makfax",
+          "title": "(Видео) (Не)заслужена победа на Арсенал против Јунајтед",
+          "link": "https://makfax.com.mk/sport/video-nezasluzhena-pobeda-na-arsenal-protiv-junajted/",
+          "published": "Sun, 20 Dec 2026 18:56:13 +0000"
         },
         {
           "source": "Makfax",
@@ -23,52 +41,34 @@
           "published": "Sun, 20 Dec 2026 17:50:06 +0000"
         },
         {
-          "source": "Makfax",
-          "title": "(Видео) Атлетико рутински ја победи Селта во Виго",
-          "link": "https://makfax.com.mk/sport/video-atletiko-rutinski-ja-pobedi-selta-vo-vigo/",
-          "published": "Sun, 20 Dec 2026 17:47:03 +0000"
-        },
-        {
-          "source": "Makfax",
-          "title": "Бронза за Унгарија – Норвежанките останаа со празни раце на ЕП",
-          "link": "https://makfax.com.mk/sport/bronza-za-ungarija-norvezhankite-ostanaa-so-prazni-race-na-ep/",
-          "published": "Sun, 20 Dec 2026 17:35:37 +0000"
-        },
-        {
-          "source": "Makfax",
-          "title": "(Видео) Хоџа го реши најголемото дерби на хрватскиот фудбал",
-          "link": "https://makfax.com.mk/sport/video-hodha-go-reshi-najgolemoto-derbi-na-hrvatskiot-fudbal/",
-          "published": "Sun, 20 Dec 2026 17:29:08 +0000"
+          "source": "NetPress",
+          "title": "Возач (79) удрил пешак пред полициска станица",
+          "link": "https://netpress.com.mk/udril-peshak-pred-policziska-stanicza/",
+          "published": "Sun, 20 Dec 2026 21:54:23 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Намалена видливост до 50 метри поради појава на магла кај Тетово",
-          "link": "https://netpress.com.mk/namalena-vidlivost-do-50-metri-poradi-pojava-na-magla-kaj-tetovo/",
-          "published": "Sun, 20 Dec 2026 18:30:43 +0000"
+          "title": "Украина обезбеди 3,15 милијарди долари од Канада за буџетот за 2027 година",
+          "link": "https://netpress.com.mk/ukraina-obezbedi-315-milijardi-dolari-od-kanada-za-budhetot-za-2027-godina/",
+          "published": "Sun, 20 Dec 2026 21:40:18 +0000"
         },
         {
           "source": "NetPress",
-          "title": "„Безбеден град” во Кочани на почетокот на следната година",
-          "link": "https://netpress.com.mk/bezbeden-grad-vo-kochani-na-pochetokot-na-slednata-godina/",
-          "published": "Sun, 20 Dec 2026 17:55:23 +0000"
+          "title": "Мистериозната „Радиостаница на Судниот ден“ емитуваше две нови пораки",
+          "link": "https://netpress.com.mk/misterioznata-radiostanicza-na-sudniot-den-emituvashe-dve-novi-poraki/",
+          "published": "Sun, 20 Dec 2026 21:05:47 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Американскиот Сенат забрани сексуални односи меѓу прaтениците и персоналот",
-          "link": "https://netpress.com.mk/amerikanskiot-senat-zabrani-seksualni-odnosi-megu-prateniczite-i-personalot/",
-          "published": "Sun, 20 Dec 2026 17:44:12 +0000"
+          "title": "Бундеслига: Победи на Шалке и Фрајбург во продолженијата",
+          "link": "https://netpress.com.mk/bundesliga-pobedi-na-shalke-i-frajburg-vo-prodolzhenijata/",
+          "published": "Sun, 20 Dec 2026 20:47:07 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Лефков: Ги слушаме барањата и очекувањата на граѓаните со цел да се изнајдат можности за реализација на истите",
-          "link": "https://netpress.com.mk/lefkov-gi-slushame-baranata-i-ochekuvanata-na-graganite-so-czel-da-se-iznajdat-mozhnosti-za-realizaczija-na-istite/",
-          "published": "Sun, 20 Dec 2026 17:30:12 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "„Алкохолот и воланот не одат во двојка“ – превентивна кампања на автопатот Тетово-Гостивар",
-          "link": "https://netpress.com.mk/alkoholot-i-volanot-ne-odat-vo-dvojka-preventivna-kampana-na-avtopatot-tetovo-gostivar/",
-          "published": "Sun, 20 Dec 2026 17:03:06 +0000"
+          "title": "Тешко повредена вработена на скопска клиника",
+          "link": "https://netpress.com.mk/teshko-povredena-vrabotena-na-skopska-klinika/",
+          "published": "Sun, 20 Dec 2026 20:42:45 +0000"
         }
       ]
     },
@@ -107,33 +107,33 @@
         },
         {
           "source": "Al Jazeera",
-          "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-          "published": "Sun, 20 Dec 2026 18:25:29 +0000"
+          "title": "What will the end of the UN mission in Lebanon mean?",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+          "published": "Sun, 20 Dec 2026 21:16:55 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Chile suspends Anglo American copper mine after toxic river spill",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-          "published": "Sun, 20 Dec 2026 18:09:55 +0000"
+          "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+          "published": "Sun, 20 Dec 2026 20:47:08 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-          "link": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
-          "published": "Sun, 20 Dec 2026 17:55:17 +0000"
+          "title": "Local New York governments sue Trump over Lake Ontario name change",
+          "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+          "published": "Sun, 20 Dec 2026 20:40:02 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
-          "link": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-          "published": "Sun, 20 Dec 2026 17:46:07 +0000"
+          "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+          "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+          "published": "Sun, 20 Dec 2026 20:19:08 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-          "published": "Sun, 20 Dec 2026 17:39:17 +0000"
+          "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+          "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+          "published": "Sun, 20 Dec 2026 20:01:23 +0000"
         }
       ]
     }
