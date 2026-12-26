@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:59:11Z",
+  "updatedAt": "2026-12-26T07:08:10Z",
   "groups": [
     {
       "region": "Македонија",
@@ -9,6 +9,18 @@
           "title": "⚠️ Не може да се вчита (извор/timeout)",
           "link": "https://mia.mk/rss",
           "published": ""
+        },
+        {
+          "source": "Makfax",
+          "title": "Скопје со буџет од 5,47 милијарди денари: 40 нови автобуси, две средни училишта и речиси две милијарди за капитални инвестиции",
+          "link": "https://makfax.com.mk/makedonija/skopje-so-budhet-od-547-milijardi-denari-40-novi-avtobusi-dve-sredni-uchilishta-i-rechisi-dve-milijardi-za-kapitalni-investicii/",
+          "published": "Sat, 26 Dec 2026 07:01:03 +0000"
+        },
+        {
+          "source": "Makfax",
+          "title": "Променливо облачно со сончеви периоди, на планините можен слаб снег",
+          "link": "https://makfax.com.mk/makedonija/promenlivo-oblachno-so-sonchevi-periodi-na-planinite-mozhen-slab-sneg/",
+          "published": "Sat, 26 Dec 2026 06:55:49 +0000"
         },
         {
           "source": "Makfax",
@@ -29,16 +41,22 @@
           "published": "Fri, 25 Dec 2026 20:28:11 +0000"
         },
         {
-          "source": "Makfax",
-          "title": "Олимпијакос го заврши трансферот на Џордан Лојд",
-          "link": "https://makfax.com.mk/sport/olimpijakos-go-zavrshi-transferot-na-dhordan-lojd/",
-          "published": "Fri, 25 Dec 2026 20:22:04 +0000"
+          "source": "NetPress",
+          "title": "Иран ја прогласи австралиската морнарица за терористичка организација",
+          "link": "https://netpress.com.mk/iran-ja-proglasi-avstraliskata-mornaricza-za-teroristichka-organizaczija/",
+          "published": "Sat, 26 Dec 2026 06:47:45 +0000"
         },
         {
-          "source": "Makfax",
-          "title": "Општина Кисела Вода го усвои Буџетот за 2027 година вреден 1.593.132.189 денари",
-          "link": "https://makfax.com.mk/makedonija/opshtina-kisela-voda-go-usvoi-budhetot-za-2027-godina-vreden-1-593-132-189-denari/",
-          "published": "Fri, 25 Dec 2026 20:19:26 +0000"
+          "source": "NetPress",
+          "title": "Стабилно со променлива облачност, без поголеми промени на температурата",
+          "link": "https://netpress.com.mk/stabilno-so-promenliva-oblachnost-bez-pogolemi-promeni-na-temperaturata/",
+          "published": "Sat, 26 Dec 2026 06:07:36 +0000"
+        },
+        {
+          "source": "NetPress",
+          "title": "Дневен хороскоп за сабота, 26-ти декември 2026-та",
+          "link": "https://netpress.com.mk/dneven-horoskop-za-sabota-26-ti-dekemvri-2026-ta/",
+          "published": "Sat, 26 Dec 2026 06:07:09 +0000"
         },
         {
           "source": "NetPress",
@@ -51,24 +69,6 @@
           "title": "Ирачките шиитски милиции велат дека се одмаздиле со напад врз американска база во Кувајт",
           "link": "https://netpress.com.mk/irachkite-shiitski-miliczii-velat-deka-se-odmazdile-so-napad-vrz-amerikanska-baza-vo-kuvajt/",
           "published": "Fri, 25 Dec 2026 22:30:47 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Кривични пријави за тетовци поради тепачка во која двајца беа избодени",
-          "link": "https://netpress.com.mk/krivichni-prijavi-za-tetovczi-poradi-tepachka-vo-koja-dvajcza-bea-izbodeni/",
-          "published": "Fri, 25 Dec 2026 22:04:58 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Србија: За „студентскиот“ претседателски кандидат погрешно е да се обвинува Русија за несреќата во Барич",
-          "link": "https://netpress.com.mk/srbija-za-studentskiot-pretsedatelski-kandidat-pogreshno-e-da-se-obvinuva-rusija-za-nesrekata-vo-barich/",
-          "published": "Fri, 25 Dec 2026 21:48:08 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Бројот жртви во свлечиштето во Перу се искачи на 70 луѓе",
-          "link": "https://netpress.com.mk/brojot-zhrtvi-vo-svlechishteto-vo-peru-se-iskachi-na-70-luge/",
-          "published": "Fri, 25 Dec 2026 21:29:56 +0000"
         }
       ]
     },
@@ -77,9 +77,9 @@
       "items": [
         {
           "source": "BBC",
-          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
           "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 25 Dec 2026 23:21:36 GMT"
+          "published": "Sat, 26 Dec 2026 04:59:12 GMT"
         },
         {
           "source": "BBC",
@@ -107,33 +107,33 @@
         },
         {
           "source": "Al Jazeera",
-          "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
-          "published": "Sat, 26 Dec 2026 00:28:49 +0000"
+          "title": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
+          "link": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
+          "published": "Sat, 26 Dec 2026 06:44:55 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "King Charles warns of technology’s potential for harm in Christmas message",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-          "published": "Sat, 26 Dec 2026 00:19:26 +0000"
+          "title": "War and inflation define uncertain future prospects for Iranians",
+          "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+          "published": "Sat, 26 Dec 2026 06:26:45 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-          "published": "Sat, 26 Dec 2026 00:00:00 +0000"
+          "title": "17 people killed in landslides and floods in Ecuador",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+          "published": "Sat, 26 Dec 2026 06:13:54 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Pro-unification parties agree to form Northern Cyprus government",
-          "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
-          "published": "Fri, 25 Dec 2026 23:50:58 +0000"
+          "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+          "link": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+          "published": "Sat, 26 Dec 2026 06:09:11 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "AI Disaster Deadlines",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-          "published": "Fri, 25 Dec 2026 23:31:32 +0000"
+          "title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+          "link": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
+          "published": "Sat, 26 Dec 2026 05:47:52 +0000"
         }
       ]
     }
