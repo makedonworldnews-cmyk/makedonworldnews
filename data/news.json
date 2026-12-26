@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:56:45Z",
+  "updatedAt": "2026-12-26T00:59:11Z",
   "groups": [
     {
       "region": "Македонија",
@@ -9,6 +9,12 @@
           "title": "⚠️ Не може да се вчита (извор/timeout)",
           "link": "https://mia.mk/rss",
           "published": ""
+        },
+        {
+          "source": "Makfax",
+          "title": "(Фото) Елизабет Харли позираше разголена, само со чорап пред новогодишната елката",
+          "link": "https://makfax.com.mk/zanimlivosti/foto-elizabet-harli-pozirashe-razgolena-samo-so-chorap-pred-novogodishnata-elkata/",
+          "published": "Fri, 25 Dec 2026 20:45:04 +0000"
         },
         {
           "source": "Makfax",
@@ -35,40 +41,34 @@
           "published": "Fri, 25 Dec 2026 20:19:26 +0000"
         },
         {
-          "source": "Makfax",
-          "title": "Вемби со 41 поен им се одмазди на Њујорк за поразот во финалето",
-          "link": "https://makfax.com.mk/sport/vembi-so-41-poen-im-se-odmazdi-na-njujork-za-porazot-vo-finaleto/",
-          "published": "Fri, 25 Dec 2026 20:16:50 +0000"
+          "source": "NetPress",
+          "title": "EUCOM вели дека се почитувало примирјето во Украина на католички Божик",
+          "link": "https://netpress.com.mk/eucom-veli-deka-se-pochituvalo-primirjeto-vo-ukraina-na-katolichki-bozhik/",
+          "published": "Fri, 25 Dec 2026 23:00:38 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Возрасни струмичани продавале и користеле кокаин во казино",
-          "link": "https://netpress.com.mk/vozrasni-strumichani-prodavale-i-koristele-kokain-vo-kazino/",
-          "published": "Fri, 25 Dec 2026 20:46:50 +0000"
+          "title": "Ирачките шиитски милиции велат дека се одмаздиле со напад врз американска база во Кувајт",
+          "link": "https://netpress.com.mk/irachkite-shiitski-miliczii-velat-deka-se-odmazdile-so-napad-vrz-amerikanska-baza-vo-kuvajt/",
+          "published": "Fri, 25 Dec 2026 22:30:47 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Општина Кисела Вода го усвои Буџетот за 2027-ма година: Развоен буџет во кој најголем акцент е ставен на капиталните инвестиции",
-          "link": "https://netpress.com.mk/opshtina-kisela-voda-go-usvoi-budhetot-za-2027-ma-godina-razvoen-budhet-vo-koj-najgolem-akczent-e-staven-na-kapitalnite-investiczii/",
-          "published": "Fri, 25 Dec 2026 20:36:51 +0000"
+          "title": "Кривични пријави за тетовци поради тепачка во која двајца беа избодени",
+          "link": "https://netpress.com.mk/krivichni-prijavi-za-tetovczi-poradi-tepachka-vo-koja-dvajcza-bea-izbodeni/",
+          "published": "Fri, 25 Dec 2026 22:04:58 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Од компликации од грип почина 42-годишна жена од Велес",
-          "link": "https://netpress.com.mk/od-komplikaczii-od-grip-pochina-42-godishna-zhena-od-veles/",
-          "published": "Fri, 25 Dec 2026 19:49:52 +0000"
+          "title": "Србија: За „студентскиот“ претседателски кандидат погрешно е да се обвинува Русија за несреќата во Барич",
+          "link": "https://netpress.com.mk/srbija-za-studentskiot-pretsedatelski-kandidat-pogreshno-e-da-se-obvinuva-rusija-za-nesrekata-vo-barich/",
+          "published": "Fri, 25 Dec 2026 21:48:08 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Почина јужноафриканскиот спринтер Муњаи",
-          "link": "https://netpress.com.mk/pochina-juzhnoafrikanskiot-sprinter-munai/",
-          "published": "Fri, 25 Dec 2026 19:11:02 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Сиљановска-Давкова на средба со деца од ЈУ „11 Октомври“",
-          "link": "https://netpress.com.mk/silanovska-davkova-na-sredba-so-decza-od-ju-11-oktomvri/",
-          "published": "Fri, 25 Dec 2026 18:59:38 +0000"
+          "title": "Бројот жртви во свлечиштето во Перу се искачи на 70 луѓе",
+          "link": "https://netpress.com.mk/brojot-zhrtvi-vo-svlechishteto-vo-peru-se-iskachi-na-70-luge/",
+          "published": "Fri, 25 Dec 2026 21:29:56 +0000"
         }
       ]
     },
@@ -77,15 +77,9 @@
       "items": [
         {
           "source": "BBC",
-          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 25 Dec 2026 13:03:48 GMT"
-        },
-        {
-          "source": "BBC",
-          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 20:56:02 GMT"
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 23:21:36 GMT"
         },
         {
           "source": "BBC",
@@ -95,9 +89,9 @@
         },
         {
           "source": "BBC",
-          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
           "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 25 Dec 2026 17:30:13 GMT"
+          "published": "Fri, 25 Dec 2026 21:15:05 GMT"
         },
         {
           "source": "BBC",
@@ -106,34 +100,40 @@
           "published": "Fri, 25 Dec 2026 16:09:00 GMT"
         },
         {
-          "source": "Al Jazeera",
-          "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-          "published": "Fri, 25 Dec 2026 20:51:52 +0000"
+          "source": "BBC",
+          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+          "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 19:26:38 GMT"
         },
         {
           "source": "Al Jazeera",
-          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-          "published": "Fri, 25 Dec 2026 20:18:38 +0000"
+          "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+          "published": "Sat, 26 Dec 2026 00:28:49 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-          "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-          "published": "Fri, 25 Dec 2026 20:12:52 +0000"
+          "title": "King Charles warns of technology’s potential for harm in Christmas message",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+          "published": "Sat, 26 Dec 2026 00:19:26 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-          "published": "Fri, 25 Dec 2026 19:45:43 +0000"
+          "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+          "published": "Sat, 26 Dec 2026 00:00:00 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Israeli strikes leave widespread destruction across Gaza",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-          "published": "Fri, 25 Dec 2026 19:15:44 +0000"
+          "title": "Pro-unification parties agree to form Northern Cyprus government",
+          "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+          "published": "Fri, 25 Dec 2026 23:50:58 +0000"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "AI Disaster Deadlines",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+          "published": "Fri, 25 Dec 2026 23:31:32 +0000"
         }
       ]
     }
